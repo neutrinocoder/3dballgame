@@ -32,7 +32,7 @@ export function BlockMaterial({
   wireframe
 }: BlockMaterialProps) {
   const isTextureValid = texture && texture !== 'none';
-  const mapPath = isTextureValid ? `/textures/${texture}.png` : undefined;
+  const mapPath = isTextureValid ? `${import.meta.env.BASE_URL}textures/${texture}.png` : undefined;
   
   // Conditionally call useTexture. We must always call it if this component renders, 
   // but we can pass an empty path or a default 1x1 pixel texture to avoid errors if it's dynamic.
